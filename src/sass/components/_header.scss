@@ -1,14 +1,21 @@
 @charset "UTF-8";
 
-header{
+header {
     padding: 2.4rem 0;
-    a{
-        margin:0 auto;
+
+    .version {
+        text-align: right;
+        width: 100%;
+        font-size: 1.2rem;
+    }
+
+    a {
+        margin: 0 auto;
         width: 20rem;
         display: block;
-        img{
+
+        img {
             width: 100%;
         }
     }
 }
-

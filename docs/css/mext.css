@@ -194,6 +194,11 @@ summary {
 header {
   padding: 2.4rem 0;
 }
+header .version {
+  text-align: right;
+  width: 100%;
+  font-size: 1.2rem;
+}
 header a {
   margin: 0 auto;
   width: 20rem;

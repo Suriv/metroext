@@ -1094,19 +1094,19 @@
   ],
   "L7": [
     {
-      "nombre": "hospital",
+      "nombre": "Hospital de Henares",
       "tipo": "cabecera",
       "codigo": "60760",
       "conexiones": []
     },
     {
-      "nombre": "henares",
+      "nombre": "Henares",
       "tipo": "intermedia",
       "codigo": "60759",
       "conexiones": []
     },
     {
-      "nombre": "jarama",
+      "nombre": "Jarama",
       "tipo": "intermedia",
       "codigo": "60758",
       "conexiones": []
@@ -1118,55 +1118,55 @@
       "conexiones": []
     },
     {
-      "nombre": "La rambla",
+      "nombre": "La Rambla",
       "tipo": "intermedia",
       "codigo": "60756",
       "conexiones": []
     },
     {
-      "nombre": "coslada",
+      "nombre": "Coslada Central",
       "tipo": "intermedia",
       "codigo": "60755",
       "conexiones": []
     },
     {
-      "nombre": "barrio puerto",
+      "nombre": "Barrio del Puerto",
       "tipo": "intermedia",
       "codigo": "60754",
       "conexiones": []
     },
     {
-      "nombre": "estadio",
+      "nombre": "Estadio Metropolitano",
       "tipo": "bifurcacion_enlace",
       "codigo": "60751",
       "conexiones": []
     },
     {
-      "nombre": "Las musas",
+      "nombre": "Las Musas",
       "tipo": "intermedia",
       "codigo": "60701",
       "conexiones": []
     },
     {
-      "nombre": "san blas",
+      "nombre": "San Blas",
       "tipo": "intermedia",
       "codigo": "60702",
       "conexiones": []
     },
     {
-      "nombre": "simancas",
+      "nombre": "Simancas",
       "tipo": "intermedia",
       "codigo": "60703",
       "conexiones": []
     },
     {
-      "nombre": "G. Noblejas",
+      "nombre": "García Noblejas",
       "tipo": "intermedia",
       "codigo": "60704",
       "conexiones": []
     },
     {
-      "nombre": "ascao",
+      "nombre": "Ascao",
       "tipo": "intermedia",
       "codigo": "60705",
       "conexiones": []
@@ -1180,25 +1180,25 @@
       ]
     },
     {
-      "nombre": "B. Concepcion",
+      "nombre": "Barrio de la Concepción",
       "tipo": "intermedia",
       "codigo": "60707",
       "conexiones": []
     },
     {
-      "nombre": "pq las avenidas",
+      "nombre": "Parque de las Avenidas",
       "tipo": "intermedia",
       "codigo": "60708",
       "conexiones": []
     },
     {
-      "nombre": "cartagena",
+      "nombre": "Cartagena",
       "tipo": "intermedia",
       "codigo": "60709",
       "conexiones": []
     },
     {
-      "nombre": "america",
+      "nombre": "Avenida de América",
       "tipo": "intermedia",
       "codigo": "60411",
       "conexiones": [
@@ -1208,21 +1208,21 @@
       ]
     },
     {
-      "nombre": "Marañon",
+      "nombre": "Gregorio Marañón",
       "tipo": "intermedia",
-      "codigo": "60711",
+      "codigo": "61008",
       "conexiones": [
         "L10"
       ]
     },
     {
-      "nombre": "alonso cano",
+      "nombre": "Alonso Cano",
       "tipo": "intermedia",
       "codigo": "60712",
       "conexiones": []
     },
     {
-      "nombre": "canal",
+      "nombre": "Canal",
       "tipo": "intermedia",
       "codigo": "60214",
       "conexiones": [
@@ -1230,13 +1230,13 @@
       ]
     },
     {
-      "nombre": "islas filipinas",
+      "nombre": "Islas Filipinas",
       "tipo": "intermedia",
       "codigo": "60714",
       "conexiones": []
     },
     {
-      "nombre": "guzman el bueno",
+      "nombre": "Guzmán el Bueno",
       "tipo": "intermedia",
       "codigo": "60620",
       "conexiones": [
@@ -1244,49 +1244,49 @@
       ]
     },
     {
-      "nombre": "Fcos. Rodriguez",
+      "nombre": "Francos Rodríguez",
       "tipo": "intermedia",
       "codigo": "60716",
       "conexiones": []
     },
     {
-      "nombre": "valdezarza",
+      "nombre": "Valdezarza",
       "tipo": "intermedia",
       "codigo": "60717",
       "conexiones": []
     },
     {
-      "nombre": "antonio machado",
+      "nombre": "Antonio Machado",
       "tipo": "intermedia",
       "codigo": "60718",
       "conexiones": []
     },
     {
-      "nombre": "Peña grande",
+      "nombre": "Peñagrande",
       "tipo": "intermedia",
       "codigo": "60719",
       "conexiones": []
     },
     {
-      "nombre": "avda. ilustracion",
+      "nombre": "Avenida de la Ilustración",
       "tipo": "intermedia",
       "codigo": "60720",
       "conexiones": []
     },
     {
-      "nombre": "lacoma",
+      "nombre": "Lacoma",
       "tipo": "intermedia",
       "codigo": "60721",
       "conexiones": []
     },
     {
-      "nombre": "arroyo fresno",
+      "nombre": "Arroyofresno",
       "tipo": "intermedia",
       "codigo": "60722",
       "conexiones": []
     },
     {
-      "nombre": "pitis",
+      "nombre": "Pitis",
       "tipo": "fin",
       "codigo": "60723",
       "conexiones": []
@@ -1311,13 +1311,13 @@
       ]
     },
     {
-      "nombre": "pinar",
+      "nombre": "Pinar del Rey",
       "tipo": "intermedia",
       "codigo": "60803",
       "conexiones": []
     },
     {
-      "nombre": "mar",
+      "nombre": "Mar de Cristal",
       "tipo": "intermedia",
       "codigo": "60418",
       "conexiones": [
@@ -1325,13 +1325,13 @@
       ]
     },
     {
-      "nombre": "Campo",
+      "nombre": "Feria de Madrid",
       "tipo": "intermedia",
       "codigo": "60805",
       "conexiones": []
     },
     {
-      "nombre": "aeropuerto",
+      "nombre": "Aeropuerto  T1-T2-T3",
       "tipo": "intermedia",
       "codigo": "60806",
       "conexiones": []
@@ -1343,7 +1343,7 @@
       "conexiones": []
     },
     {
-      "nombre": "t4",
+      "nombre": "Aeropuerto T4",
       "tipo": "fin",
       "codigo": "60808",
       "conexiones": []
@@ -1351,25 +1351,25 @@
   ],
   "L9": [
     {
-      "nombre": "Paco de Lucia",
+      "nombre": "Paco de Lucía",
       "tipo": "cabecera",
-      "codigo": "",
+      "codigo": "60952",
       "conexiones": []
     },
     {
       "nombre": "Mirasierra",
       "tipo": "intermedia",
-      "codigo": "",
+      "codigo": "60951",
       "conexiones": []
     },
     {
-      "nombre": "Herrera oria",
+      "nombre": "Herrera Oría",
       "tipo": "intermedia",
       "codigo": "60901",
       "conexiones": []
     },
     {
-      "nombre": "bario el pilar",
+      "nombre": "Barrio del Pilar",
       "tipo": "intermedia",
       "codigo": "60902",
       "conexiones": []
@@ -1381,22 +1381,22 @@
       "conexiones": []
     },
     {
-      "nombre": "castilla",
+      "nombre": "Plaza de Castilla",
       "tipo": "intermedia",
-      "codigo": "70101",
+      "codigo": "60101",
       "conexiones": [
         "L1",
         "L10"
       ]
     },
     {
-      "nombre": "Pastrana",
+      "nombre": "Duque de Pastrana",
       "tipo": "intermedia",
       "codigo": "60905",
       "conexiones": []
     },
     {
-      "nombre": "pio xii",
+      "nombre": "Pío XII",
       "tipo": "intermedia",
       "codigo": "60906",
       "conexiones": []
@@ -1410,19 +1410,19 @@
       ]
     },
     {
-      "nombre": "concha espina",
+      "nombre": "Concha Espina",
       "tipo": "intermedia",
       "codigo": "60908",
       "conexiones": []
     },
     {
-      "nombre": "Cruz del rayo",
+      "nombre": "Cruz del Rayo",
       "tipo": "intermedia",
       "codigo": "60909",
       "conexiones": []
     },
     {
-      "nombre": "america",
+      "nombre": "Avenida de América",
       "tipo": "intermedia",
       "codigo": "60411",
       "conexiones": [
@@ -1432,7 +1432,7 @@
       ]
     },
     {
-      "nombre": "balboa",
+      "nombre": "Nuñez de Balboa",
       "tipo": "intermedia",
       "codigo": "60510",
       "conexiones": [
@@ -1440,12 +1440,10 @@
       ]
     },
     {
-      "nombre": "Vergara",
+      "nombre": "Príncipe de Vergara",
       "tipo": "intermedia",
       "codigo": "60204",
-      "conexiones": [
-        "L2"
-      ]
+      "conexiones": []
     },
     {
       "nombre": "Ibiza",
@@ -1454,7 +1452,7 @@
       "conexiones": []
     },
     {
-      "nombre": "baranda",
+      "nombre": "Sainz de Baranda",
       "tipo": "intermedia",
       "codigo": "60612",
       "conexiones": [
@@ -1468,13 +1466,13 @@
       "conexiones": []
     },
     {
-      "nombre": "vinateros",
+      "nombre": "Vinateros",
       "tipo": "intermedia",
       "codigo": "60916",
       "conexiones": []
     },
     {
-      "nombre": "artilleros",
+      "nombre": "Artilleros",
       "tipo": "intermedia",
       "codigo": "60917",
       "conexiones": []
@@ -1486,7 +1484,7 @@
       "conexiones": []
     },
     {
-      "nombre": "valdebernardo",
+      "nombre": "Valdebernardo",
       "tipo": "intermedia",
       "codigo": "60919",
       "conexiones": []
@@ -1498,37 +1496,37 @@
       "conexiones": []
     },
     {
-      "nombre": "san cipriano",
+      "nombre": "San Cipriano",
       "tipo": "intermedia",
       "codigo": "60921",
       "conexiones": []
     },
     {
-      "nombre": "puerta",
+      "nombre": "Puerta de Arganda",
       "tipo": "bifurcacion_enlace",
       "codigo": "60922",
       "conexiones": []
     },
     {
-      "nombre": "urbanizaciones",
+      "nombre": "Rivas Urbanizaciones",
       "tipo": "intermedia",
       "codigo": "60924",
       "conexiones": []
     },
     {
-      "nombre": "rivas",
+      "nombre": "Rivas Futura",
       "tipo": "intermedia",
       "codigo": "60926",
       "conexiones": []
     },
     {
-      "nombre": "la poveda",
+      "nombre": "La Poveda",
       "tipo": "intermedia",
       "codigo": "60927",
       "conexiones": []
     },
     {
-      "nombre": "arganda",
+      "nombre": "Arganda del Rey",
       "tipo": "fin",
       "codigo": "60928",
       "conexiones": []
@@ -1536,13 +1534,13 @@
   ],
   "L10": [
     {
-      "nombre": "hospital",
+      "nombre": "Hospital Infanta Sofía",
       "tipo": "cabecera",
       "codigo": "61061",
       "conexiones": []
     },
     {
-      "nombre": "reyes catolicos",
+      "nombre": "Reyes Católicos",
       "tipo": "intermedia",
       "codigo": "61060",
       "conexiones": []
@@ -1554,37 +1552,37 @@
       "conexiones": []
     },
     {
-      "nombre": "manuel de falla",
+      "nombre": "Manuel de Falla",
       "tipo": "intermedia",
       "codigo": "61058",
       "conexiones": []
     },
     {
-      "nombre": "valdavia",
+      "nombre": "Marqués de la Valdavia",
       "tipo": "intermedia",
       "codigo": "61057",
       "conexiones": []
     },
     {
-      "nombre": "la moraleja",
+      "nombre": "La Moraleja",
       "tipo": "intermedia",
       "codigo": "61056",
       "conexiones": []
     },
     {
-      "nombre": "La granja",
+      "nombre": "La Granja",
       "tipo": "intermedia",
       "codigo": "61055",
       "conexiones": []
     },
     {
-      "nombre": "ronda",
+      "nombre": "Ronda de la Comunicación",
       "tipo": "intermedia",
       "codigo": "61054",
       "conexiones": []
     },
     {
-      "nombre": "Las tablas",
+      "nombre": "Las Tablas",
       "tipo": "intermedia",
       "codigo": "61053",
       "conexiones": [
@@ -1592,25 +1590,25 @@
       ]
     },
     {
-      "nombre": "monte carmelo",
+      "nombre": "Montecarmelo",
       "tipo": "intermedia",
       "codigo": "61052",
       "conexiones": []
     },
     {
-      "nombre": "3 olivos",
+      "nombre": "Tres Olivos",
       "tipo": "bifurcacion_enlace",
       "codigo": "61051",
       "conexiones": []
     },
     {
-      "nombre": "fuencarral",
+      "nombre": "Fuencarral",
       "tipo": "intermedia",
       "codigo": "61001",
       "conexiones": []
     },
     {
-      "nombre": "begoña",
+      "nombre": "Begoña",
       "tipo": "intermedia",
       "codigo": "61002",
       "conexiones": []
@@ -1618,15 +1616,15 @@
     {
       "nombre": "Chamartin",
       "tipo": "intermedia",
-      "codigo": "61003",
+      "codigo": "60151",
       "conexiones": [
         "L1"
       ]
     },
     {
-      "nombre": "castilla",
+      "nombre": "Plaza de Castilla",
       "tipo": "intermedia",
-      "codigo": "70101",
+      "codigo": "60101",
       "conexiones": [
         "L1",
         "L9"
@@ -1639,7 +1637,7 @@
       "conexiones": []
     },
     {
-      "nombre": "bernabéu",
+      "nombre": "Santiago Bernabéu",
       "tipo": "intermedia",
       "codigo": "61006",
       "conexiones": []
@@ -1654,15 +1652,15 @@
       ]
     },
     {
-      "nombre": "Marañon",
+      "nombre": "Gregorio Marañon",
       "tipo": "intermedia",
-      "codigo": "60711",
+      "codigo": "61008",
       "conexiones": [
         "L7"
       ]
     },
     {
-      "nombre": "alonso martinez",
+      "nombre": "Alonso Martinez",
       "tipo": "intermedia",
       "codigo": "60404",
       "conexiones": [
@@ -1671,7 +1669,7 @@
       ]
     },
     {
-      "nombre": "tribunal",
+      "nombre": "Tribunal",
       "tipo": "intermedia",
       "codigo": "60110",
       "conexiones": [
@@ -1679,7 +1677,7 @@
       ]
     },
     {
-      "nombre": "pza. españa",
+      "nombre": "Plaza de España",
       "tipo": "intermedia",
       "codigo": "60308",
       "conexiones": [
@@ -1687,16 +1685,16 @@
       ]
     },
     {
-      "nombre": "P. Pio",
+      "nombre": "Príncipe Pío",
       "tipo": "intermedia",
-      "codigo": "60625",
+      "codigo": "60309",
       "conexiones": [
         "L6",
         "RAMAL"
       ]
     },
     {
-      "nombre": "lago",
+      "nombre": "Lago",
       "tipo": "intermedia",
       "codigo": "61013",
       "conexiones": []
@@ -1708,7 +1706,7 @@
       "conexiones": []
     },
     {
-      "nombre": "c. campo",
+      "nombre": "Casa de Campo",
       "tipo": "intermedia",
       "codigo": "60530",
       "conexiones": [
@@ -1716,7 +1714,7 @@
       ]
     },
     {
-      "nombre": "Colonia jardin",
+      "nombre": "Colonia Jardin",
       "tipo": "intermedia",
       "codigo": "61016",
       "conexiones": [
@@ -1724,7 +1722,7 @@
       ]
     },
     {
-      "nombre": "aviacion",
+      "nombre": "Aviación Española",
       "tipo": "intermedia",
       "codigo": "61018",
       "conexiones": []
@@ -1736,13 +1734,13 @@
       "conexiones": []
     },
     {
-      "nombre": "vilumbrales",
+      "nombre": "Joaquín Vilumbrales",
       "tipo": "intermedia",
       "codigo": "61020",
       "conexiones": []
     },
     {
-      "nombre": "puerta",
+      "nombre": "Puerta del Sur",
       "tipo": "fin",
       "codigo": "61021",
       "conexiones": [
@@ -1752,7 +1750,7 @@
   ],
   "L11": [
     {
-      "nombre": "eliptica",
+      "nombre": "Plaza Eliptica",
       "tipo": "cabecera",
       "codigo": "60605",
       "conexiones": [
@@ -1760,37 +1758,37 @@
       ]
     },
     {
-      "nombre": "abrantes",
+      "nombre": "Abrantes",
       "tipo": "intermedia",
       "codigo": "61102",
       "conexiones": []
     },
     {
-      "nombre": "pan bendito",
+      "nombre": "Pan Bendito",
       "tipo": "intermedia",
       "codigo": "61103",
       "conexiones": []
     },
     {
-      "nombre": "san francisco",
+      "nombre": "San Francisco",
       "tipo": "intermedia",
       "codigo": "61104",
       "conexiones": []
     },
     {
-      "nombre": "carabanchel",
+      "nombre": "Carabanchel Alto",
       "tipo": "intermedia",
       "codigo": "61105",
       "conexiones": []
     },
     {
-      "nombre": "la peseta",
+      "nombre": "La Peseta",
       "tipo": "intermedia",
       "codigo": "61106",
       "conexiones": []
     },
     {
-      "nombre": "la fortuna",
+      "nombre": "La Fortuna",
       "tipo": "fin",
       "codigo": "61107",
       "conexiones": []
@@ -1798,8 +1796,64 @@
   ],
   "L12": [
     {
-      "nombre": "Loranca",
+      "nombre": "Puerta del Sur",
       "tipo": "cabecera",
+      "codigo": "61201",
+      "conexiones": [
+        "L10"
+      ]
+    },
+    {
+      "nombre": "Parque Lisboa",
+      "tipo": "intermedia",
+      "codigo": "61202",
+      "conexiones": []
+    },
+    {
+      "nombre": "Alcorcón Central",
+      "tipo": "intermedia",
+      "codigo": "61203",
+      "conexiones": []
+    },
+    {
+      "nombre": "Parque Oeste",
+      "tipo": "intermedia",
+      "codigo": "61204",
+      "conexiones": []
+    },
+    {
+      "nombre": "Universidad Rey Juan Carlos",
+      "tipo": "intermedia",
+      "codigo": "61205",
+      "conexiones": []
+    },
+    {
+      "nombre": "Móstoles Central",
+      "tipo": "intermedia",
+      "codigo": "61206",
+      "conexiones": []
+    },
+    {
+      "nombre": "Pradillo",
+      "tipo": "intermedia",
+      "codigo": "61207",
+      "conexiones": []
+    },
+    {
+      "nombre": "Hospital de Móstoles",
+      "tipo": "intermedia",
+      "codigo": "61208",
+      "conexiones": []
+    },
+    {
+      "nombre": "Manuela Malasaña",
+      "tipo": "intermedia",
+      "codigo": "61209",
+      "conexiones": []
+    },
+    {
+      "nombre": "Loranca",
+      "tipo": "intermedia",
       "codigo": "61210",
       "conexiones": []
     },
@@ -1907,64 +1961,8 @@
     },
     {
       "nombre": "San Nicasio",
-      "tipo": "intermedia",
-      "codigo": "61230",
-      "conexiones": []
-    },
-    {
-      "nombre": "Puerta del Sur",
-      "tipo": "intermedia",
-      "codigo": "61201",
-      "conexiones": [
-        "L10"
-      ]
-    },
-    {
-      "nombre": "Parque Lisboa",
-      "tipo": "intermedia",
-      "codigo": "61202",
-      "conexiones": []
-    },
-    {
-      "nombre": "Alcorcón Central",
-      "tipo": "intermedia",
-      "codigo": "61203",
-      "conexiones": []
-    },
-    {
-      "nombre": "Parque Oeste",
-      "tipo": "intermedia",
-      "codigo": "61204",
-      "conexiones": []
-    },
-    {
-      "nombre": "Universidad Rey Juan Carlos",
-      "tipo": "intermedia",
-      "codigo": "61205",
-      "conexiones": []
-    },
-    {
-      "nombre": "Móstoles Central",
-      "tipo": "intermedia",
-      "codigo": "61206",
-      "conexiones": []
-    },
-    {
-      "nombre": "Pradillo",
-      "tipo": "intermedia",
-      "codigo": "61207",
-      "conexiones": []
-    },
-    {
-      "nombre": "Hospital de Móstoles",
-      "tipo": "intermedia",
-      "codigo": "61208",
-      "conexiones": []
-    },
-    {
-      "nombre": "Manuela Malasaña",
       "tipo": "fin",
-      "codigo": "61209",
+      "codigo": "61230",
       "conexiones": []
     }
   ],
@@ -1999,7 +1997,7 @@
       ]
     },
     {
-      "nombre": "Fuente de la mora",
+      "nombre": "Fuente de la Mora",
       "tipo": "intermedia",
       "codigo": "65112",
       "conexiones": []
@@ -2013,13 +2011,13 @@
     {
       "nombre": "Antonio Saura",
       "tipo": "intermedia",
-      "codigo": "65113",
+      "codigo": "¿65114?",
       "conexiones": []
     },
     {
       "nombre": "Álvarez de Villaamil",
       "tipo": "intermedia",
-      "codigo": "65113",
+      "codigo": "¿65115?",
       "conexiones": []
     },
     {
@@ -2037,13 +2035,13 @@
     {
       "nombre": "Palas del Rey",
       "tipo": "intermedia",
-      "codigo": "65117",
+      "codigo": "¿65118?",
       "conexiones": []
     },
     {
       "nombre": "Las Tablas",
       "tipo": "fin",
-      "codigo": "65117",
+      "codigo": "651053",
       "conexiones": [
         "L10"
       ]
