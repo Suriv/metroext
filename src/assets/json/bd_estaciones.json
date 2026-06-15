@@ -917,7 +917,7 @@
     {
       "nombre": "Plaza Elíptica",
       "tipo": "intermedia",
-      "codigo": "60605",
+      "codigo": "60605 - 70605 - 70629",
       "conexiones": [
         "L11"
       ]
@@ -1752,7 +1752,7 @@
     {
       "nombre": "Plaza Eliptica",
       "tipo": "cabecera",
-      "codigo": "60605",
+      "codigo": "60605 - 70605 - 70629",
       "conexiones": [
         "L6"
       ]
@@ -1798,7 +1798,7 @@
     {
       "nombre": "Puerta del Sur",
       "tipo": "cabecera",
-      "codigo": "61201",
+      "codigo": "61021",
       "conexiones": [
         "L10"
       ]
@@ -1970,7 +1970,7 @@
     {
       "nombre": "Ópera",
       "tipo": "cabecera",
-      "codigo": "60625",
+      "codigo": "60209",
       "conexiones": [
         "L2",
         "L5"
@@ -1979,7 +1979,7 @@
     {
       "nombre": "Príncipe Pío",
       "tipo": "fin",
-      "codigo": "60209",
+      "codigo": "60625",
       "conexiones": [
         "L6",
         "L10"
@@ -1999,49 +1999,49 @@
     {
       "nombre": "Fuente de la Mora",
       "tipo": "intermedia",
-      "codigo": "65112",
+      "codigo": "65112 / CO-25112",
       "conexiones": []
     },
     {
       "nombre": "Virgen del Cortijo",
       "tipo": "intermedia",
-      "codigo": "65113",
+      "codigo": "65113 / CO-25113",
       "conexiones": []
     },
     {
       "nombre": "Antonio Saura",
       "tipo": "intermedia",
-      "codigo": "¿65114?",
+      "codigo": "83635",
       "conexiones": []
     },
     {
       "nombre": "Álvarez de Villaamil",
       "tipo": "intermedia",
-      "codigo": "¿65115?",
+      "codigo": "83636",
       "conexiones": []
     },
     {
       "nombre": "Blasco Ibañez",
       "tipo": "intermedia",
-      "codigo": "65116",
+      "codigo": "65116 / CO-25116",
       "conexiones": []
     },
     {
       "nombre": "María Tudor",
       "tipo": "intermedia",
-      "codigo": "65117",
+      "codigo": "65117 / CO-25117",
       "conexiones": []
     },
     {
       "nombre": "Palas del Rey",
       "tipo": "intermedia",
-      "codigo": "¿65118?",
+      "codigo": "83639",
       "conexiones": []
     },
     {
       "nombre": "Las Tablas",
       "tipo": "fin",
-      "codigo": "651053",
+      "codigo": "83640",
       "conexiones": [
         "L10"
       ]
