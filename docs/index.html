@@ -26,7 +26,26 @@
       </a>
     </header>
     <article class="station-search__box">
-      <input class="station-search__box--input" type="search" value="Busca una estación" />
+      <label class="station-search__box--label" for="station-search-input">Busca una estación</label>
+      <input
+        id="station-search-input"
+        class="station-search__box--input"
+        type="search"
+        placeholder="Busca una estación"
+        autocomplete="off"
+        role="combobox"
+        aria-autocomplete="list"
+        aria-expanded="false"
+        aria-controls="station-search-results"
+        aria-activedescendant=""
+      />
+      <ul
+        id="station-search-results"
+        class="station-search__results"
+        role="listbox"
+        aria-label="Sugerencias de estaciones"
+        hidden
+      ></ul>
     </article>
     <article class="lines_list">
       <ul class="lines_list__container">
