@@ -1,11 +1,11 @@
 {
   "name": "Metroext",
   "description": "Charge Price in Spain",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "author": "iSuriv",
   "repository": {
     "type": "git",
-    "url": "https://github.com/Suriv/chargeprices.git"
+    "url": "https://github.com/Suriv/metroext.git"
   },
   "devDependencies": {
     "grunt": "1.6.3",
