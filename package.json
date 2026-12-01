@@ -1,5 +1,5 @@
 {
-  "name": "chargeprice",
+  "name": "Metroext",
   "description": "Charge Price in Spain",
   "version": "1.0.0",
   "author": "iSuriv",
@@ -8,14 +8,14 @@
     "url": "https://github.com/Suriv/chargeprices.git"
   },
   "devDependencies": {
-    "grunt": "1.6.2",
+    "grunt": "1.6.3",
     "grunt-cli": "1.5.0",
     "grunt-contrib-clean": "2.0.1",
     "grunt-contrib-connect": "5.0.1",
     "grunt-contrib-copy": "1.0.0",
     "grunt-contrib-uglify": "5.2.2",
-    "grunt-contrib-watch": "1.1.0",
+    "grunt-contrib-watch": "^0.4.4",
     "grunt-sass": "^4.1.0",
-    "sass": "^1.100.0"
+    "sass": "^1.108.2"
   }
 }
