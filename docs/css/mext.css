@@ -508,3 +508,50 @@ header a img {
   font-size: 1.8rem;
   font-weight: bold;
 }
+
+.station-search {
+  padding: 2.4rem 1.6rem;
+}
+.station-search__header {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 2rem;
+}
+.station-search__title {
+  width: 100%;
+  font-size: 4rem;
+}
+.station-search__name {
+  width: 100%;
+  font-size: 3rem;
+}
+.station-search__code {
+  width: 100%;
+  font-size: 2rem;
+}
+.station-search__box {
+  max-width: 40rem;
+  margin: 0 auto;
+}
+.station-search__box--input {
+  width: 100%;
+  font-size: 1.8rem;
+  padding: 1rem;
+  background: #000;
+  color: #fff;
+  border: 1px solid white;
+  border-radius: 0.5rem;
+}
+.station-search__box--input:focus-within {
+  outline-color: red;
+}
+.station-search .station-card__header--connect span {
+  font-size: 4rem;
+}
+@media (width > 768px) {
+  .station-search {
+    max-width: 60rem;
+    margin: 0 auto;
+    padding: 2.4rem 0;
+  }
+}

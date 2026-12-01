@@ -1,0 +1,53 @@
+@charset "UTF-8";
+
+@use '../core/mixins';
+
+.station-search {
+  padding: 2.4rem 1.6rem;
+
+  &__header {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 2rem;
+  }
+
+  &__title {
+    width: 100%;
+    font-size: 4rem;
+  }
+  &__name {
+    width: 100%;
+    font-size: 3rem;
+  }
+  &__code {
+    width: 100%;
+    font-size: 2rem;
+  }
+
+  &__box {
+    max-width: 40rem;
+    margin: 0 auto;
+
+    &--input {
+      width: 100%;
+      font-size: 1.8rem;
+      padding: 1rem;
+      background: #000;
+      color: #fff;
+      border: 1px solid white;
+      border-radius: 0.5rem;
+
+      &:focus-within {
+        outline-color: red;
+      }
+    }
+  }
+  .station-card__header--connect span {
+    font-size: 4rem;
+  }
+  @include mixins.tablet {
+    max-width: 60rem;
+    margin: 0 auto;
+    padding: 2.4rem 0;
+  }
+}
