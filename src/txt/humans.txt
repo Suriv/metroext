@@ -1,7 +1,7 @@
 /* TEAM */
 
 
-Your title: Charge prices.
+Your title: Metroext
 
 
 Site: https://isuriv.com/
@@ -9,25 +9,11 @@ Site: https://isuriv.com/
 Twitter: https://twitter.com/isuriv
 Location: Madrid,Spain
 
-                        [...]
-
-
-
-/* THANKS */
-
-
-ForoEV: Fernando Pina (https://twitter.com/fpina_) y el hilo de ForoEV dónde la gente  colabora (http://foroev.com/index.php?topic=4466.0)
-
-
-
-                        [...]
-
-
 
 /* SITE */
 
 
-Last update: 2020/07/29
+Last update: 2026/12/17
 
 
 Standards: HTML5, CSS3
